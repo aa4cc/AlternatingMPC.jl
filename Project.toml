@@ -1,0 +1,20 @@
+name = "AlternatingMPC"
+uuid = "669a6a7f-5ceb-4909-bfac-7194a5b2134f"
+authors = ["Adam Uchytil <uchytada@fel.cvut.cz>"]
+version = "0.1.0"
+
+[deps]
+Clarabel = "61c947e1-3e6d-4ee4-985a-eec8c727bd6e"
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+OSQP = "ab2f91bb-94b4-55e3-9ba0-7f65df51de79"
+SparseArrays = "2f01184e-e22b-5df5-ae63-d93ebab69eaf"
+Statistics = "10745b16-79ce-11e8-11f9-7d13ad32a3b2"
+ToeplitzMatrices = "c751599d-da0a-543b-9d20-d0a503d91d24"
+
+[compat]
+Clarabel = "0.11.0"
+LinearAlgebra = "1.11.0"
+OSQP = "0.8.1"
+SparseArrays = "1.11.0"
+Statistics = "1.11.1"
+ToeplitzMatrices = "0.8.5"
